@@ -14,8 +14,24 @@ Step 4 : Launch Rainmeter Open My Folder and load the .ini file.
 Step 5 : Once Working correctly open .ini file in notepad and rename line 49 to your games folder or steam.exe                                  
 
 Sound Effects :                                                                                                         
-Step 1 Download Sound manager, https://github.com/ORelio/Sound-Manager                                                                             
-Step 2 : Enable Half-Life 2 Audio.                                                                                                                                           
+Step 1 : Download Sound manager, https://github.com/ORelio/Sound-Manager                                                                             
+Step 2 : Enable Half-Life 2 Audio.
 
-As far as the Jarvis Ai / HEV (Hazardous Environment) Suit Ai goes, i have a snapdragon processor so alot of you would not be able to use it as i programmed it for the arm chip. if you want me to make it for regular processors let me know on my instagram @FrenciTek  
+                           
+Smooth Windows Bar :                                                                                                                                                                                                                                               
+Step 1 : Download Smooth Bar version 6.0 (can go higher at your own risk,) https://github.com/fursonek/smooth/releases#release-v0.6.0           
+Step 2 : Run Smooth.exe                                                                      
+Step 3 : Customise it however you want                                                                                                                     
+
+As far as the Jarvis Ai / HEV (Hazardous Environment) Suit Ai goes, i have a snapdragon processor so alot of you would not be able to use it as i programmed it for the arm chip. if you want me to make it for regular processors let me know on my instagram @FrenciTek                                                                                                 
+
+
+
+
+
+This is how it looks Like without jarvis / with jarvis
+                                                                                                                                                                     
+                                                                                                                                              
+<img width="2880" height="1920" alt="image" src="https://github.com/user-attachments/assets/c4dc8980-f580-445d-a64e-920f02c3d435" />
+<img width="2880" height="1920" alt="image" src="https://github.com/user-attachments/assets/50f4ee43-fc19-4934-a12a-e60baa26750b" />
 

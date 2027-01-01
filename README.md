@@ -39,3 +39,4 @@ This is how it looks Like without jarvis / with jarvis
 <img width="2880" height="1920" alt="image" src="https://github.com/user-attachments/assets/c4dc8980-f580-445d-a64e-920f02c3d435" />
 <img width="2880" height="1920" alt="image" src="https://github.com/user-attachments/assets/50f4ee43-fc19-4934-a12a-e60baa26750b" />
 
+<img width="724" height="406" alt="image" src="https://github.com/user-attachments/assets/2e154829-e7c7-48a3-a3c4-6ddba106e331" />

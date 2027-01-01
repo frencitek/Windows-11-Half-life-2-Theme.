@@ -9,7 +9,7 @@ HOW TO DOWNLOAD
 Main Menu :                                                         
 Step 1 : Download Rainmeter, https://www.rainmeter.net/                                                                                              
 Step 2 : Go to C:\Users\\(your user)\Documents\Rainmeter\Skins                                                                            
-Step 3 : Upload My "Skin" besides all the other ones.                                                         
+Step 3 : Upload My "Half Life Menu" besides all the other ones.                                                         
 Step 4 : Launch Rainmeter Open My Folder and load the .ini file.                                                  
 Step 5 : Once Working correctly open .ini file in notepad and rename line 49 to your games folder or steam.exe                                  
 
@@ -21,9 +21,13 @@ Step 2 : Enable Half-Life 2 Audio.
 Smooth Windows Bar :                                                                                                                                                                                                                                               
 Step 1 : Download Smooth Bar version 6.0 (can go higher at your own risk,) https://github.com/fursonek/smooth/releases#release-v0.6.0           
 Step 2 : Run Smooth.exe                                                                      
-Step 3 : Customise it however you want                                                                                                                     
-
-As far as the Jarvis Ai / HEV (Hazardous Environment) Suit Ai goes, i have a snapdragon processor so alot of you would not be able to use it as i programmed it for the arm chip. if you want me to make it for regular processors let me know on my instagram @FrenciTek                                                                                                 
+Step 3 : Customise it however you want                        
+                                                                                                                                                         
+(Optionsal, Headcrab Pet that runs around and you can kill)                                                                                     
+Step 1 : Download Rainmeter, https://www.rainmeter.net/                                                                                             Step 2 : Go to C:\Users\\(your user)\Documents\Rainmeter\Skins                                                                             
+Step 3 : Upload My "SkitterBud" besides all the other ones.                                                         
+Step 4 : Launch Rainmeter Open My Folder and load the .ini file.                                                                
+                                                                                                                                                   As far as the Jarvis Ai / HEV (Hazardous Environment) Suit Ai goes, i have a snapdragon processor so alot of you would not be able to use it as i programmed it for the arm chip. if you want me to make it for regular processors let me know on my instagram @FrenciTek                                                                                                 
 
 
 
